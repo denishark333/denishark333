@@ -33,11 +33,11 @@
 
 
 
-Sou desenvolvedor de software e criador de conteúdo. Entre uma livestream e outra, construo ferramentas que resolvem problemas que encontro no dia a dia, e que, muitas vezes, também podem ajudar outras pessoas.
+<p align="center">Sou desenvolvedor de software e criador de conteúdo. Entre uma livestream e outra, construo ferramentas que resolvem problemas que encontro no dia a dia, e que, muitas vezes, também podem ajudar outras pessoas.</p>
 
-Meu trabalho passa por aplicações web, integrações entre plataformas, automação e inteligência artificial. Gosto especialmente de projetos que não terminam quando o código funciona: eles precisam ser úteis, fáceis de usar e continuar evoluindo com quem os utiliza.
+<p align="center">Meu trabalho passa por aplicações web, integrações entre plataformas, automação e inteligência artificial. Gosto especialmente de projetos que não terminam quando o código funciona: eles precisam ser úteis, fáceis de usar e continuar evoluindo com quem os utiliza.</p>
 
-Hoje, boa parte do que desenvolvo gira em torno de dois interesses que se encontram: **tecnologia para criadores de conteúdo** e **ferramentas para comunidades de jogos**.
+<p align="center">Hoje, boa parte do que desenvolvo gira em torno de dois interesses que se encontram: <strong>tecnologia para criadores de conteúdo</strong> e <strong>ferramentas para comunidades de jogos</strong>.</p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
