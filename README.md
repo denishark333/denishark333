@@ -39,6 +39,12 @@ Meu trabalho passa por aplicações web, integrações entre plataformas, automa
 
 Hoje, boa parte do que desenvolvo gira em torno de dois interesses que se encontram: **tecnologia para criadores de conteúdo** e **ferramentas para comunidades de jogos**.
 
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="./profile/streak.svg" alt="Sequência de contribuições de denishark333 no GitHub" width="495" height="195" />
+  </a>
+</p>
+
 ## O que estou construindo
 
 ### [Serial Healer's HUB](https://www.serialhealer.com.br)
