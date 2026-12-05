@@ -2,7 +2,7 @@ name: Update streak stats
 
 on:
   schedule:
-    - cron: "17 9 * * *"
+    - cron: "0 3 * * *" # 03:00 UTC / 00:00 em Brasilia
   push:
     paths:
       - .github/workflows/streak-stats.yml
@@ -28,7 +28,7 @@ jobs:
       - name: Generate streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
-          options: user=${{ github.repository_owner }}&theme=hacker&hide_border=true&border_radius=4.5&timezone=America%2FSao_Paulo&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=rust-ferris-dark&hide_border=true&border_radius=4.5&timezone=America%2FSao_Paulo&disable_animations=true
           path: profile/streak.svg
 
       - name: Commit updated card
