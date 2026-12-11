@@ -75,7 +75,7 @@ O Serial ClipPRO nasceu para ajudar nesse processo: transformar VODs em clipes c
 
 O Serial Creator Studio nasceu de outra dificuldade que conheço bem como streamer: acompanhar canais e conteúdos espalhados por várias plataformas.
 
-Estou desenvolvendo uma dashboard para centralizar a administração de **YouTube, Twitch e Kick**, reunindo informações e recursos que normalmente exigem navegar entre diferentes painéis.
+Estou desenvolvendo uma Dashboard para centralizar a administração de **YouTube, Twitch e Kick**, reunindo informações e recursos que normalmente exigem navegar entre diferentes painéis.
 
 Cada usuário pode entrar com sua conta e conectar outros canais ao próprio estúdio. A integração Google já foi verificada, e o projeto continua evoluindo com o uso real.
 
