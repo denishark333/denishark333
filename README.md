@@ -60,9 +60,9 @@ O Serial ClipPRO nasceu para ajudar nesse processo: transformar VODs da Twitch, 
 É um dos projetos em que mais exploro Python, modelos de linguagem, processamento de conteúdo e a integração de diferentes etapas em um fluxo de trabalho prático.
 
 <p align="center">
-  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI"><img src="https://img.shields.io/github/stars/denishark333/SerialClipPRO-Local-AI?style=for-the-badge&logo=github&label=Stars&color=8b5cf6" alt="Estrelas do Serial ClipPRO no GitHub" /></a>
-  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI/releases"><img src="https://img.shields.io/github/downloads/denishark333/SerialClipPRO-Local-AI/total?style=for-the-badge&label=Downloads&color=c04cff" alt="Downloads do Serial ClipPRO" /></a>
-  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI/releases/latest"><img src="https://img.shields.io/github/v/release/denishark333/SerialClipPRO-Local-AI?style=for-the-badge&label=Vers%C3%A3o&color=84cc16" alt="Versão mais recente do Serial ClipPRO" /></a>
+  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI"><img src="https://img.shields.io/github/stars/denishark333/SerialClipPRO-Local-AI?style=flat&logo=github&label=Stars&color=8b5cf6" alt="Estrelas do Serial ClipPRO no GitHub" /></a>
+  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI/releases"><img src="https://img.shields.io/github/downloads/denishark333/SerialClipPRO-Local-AI/total?style=flat&label=Downloads&color=c04cff" alt="Downloads do Serial ClipPRO" /></a>
+  <a href="https://github.com/denishark333/SerialClipPRO-Local-AI/releases/latest"><img src="https://img.shields.io/github/v/release/denishark333/SerialClipPRO-Local-AI?style=flat&label=Vers%C3%A3o&color=84cc16" alt="Versão mais recente do Serial ClipPRO" /></a>
 </p>
 
 ### [Serial Creator Studio](https://creatorstudio.serialhealer.com.br/)
