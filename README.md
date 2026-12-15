@@ -47,31 +47,23 @@
 
 ## O que estou construindo
 
-### [Serial Healer's HUB](https://www.serialhealer.com.br)
-
-O Serial Healer é o ponto de encontro entre minhas livestreams, os projetos que desenvolvo e as comunidades das quais participo.
-
-Mais do que reunir links, a ideia é ter um espaço próprio para publicar conteúdo, disponibilizar ferramentas e dar continuidade ao que acontece durante as transmissões. É também onde posso experimentar soluções que fazem sentido tanto para mim quanto para outros jogadores e criadores.
-
-
-### [Chrono Odyssey | Interactive Map](https://www.chronoodyssey.com.br)
-
-Começou com uma necessidade simples: facilitar a exploração e a troca de informações sobre o mundo de *Chrono Odyssey*.
-
-O projeto cresceu para um mapa interativo com pontos de interesse, filtros e recursos de colaboração. Foi desenvolvido pensando na participação da comunidade, não apenas na consulta de informações.
-
-Um dos resultados mais interessantes tem sido a visibilidade do projeto nas buscas pelo jogo, mesmo concorrendo por atenção com fontes oficiais. Para mim, é um bom exemplo de como uma ferramenta independente pode conquistar espaço quando resolve um problema real.
-
-
 ### [Serial ClipPRO](https://www.serialclip.pro)
+
+<a href="https://www.serialclip.pro"><img src="./profile/banners/01_serial_clippro.webp" alt="Serial ClipPRO: cortes verticais das suas lives com IA local, grátis e de código aberto" width="100%" /></a>
 
 Quem faz livestream sabe que uma transmissão não termina quando a live acaba. Muitas vezes, os melhores momentos ficam perdidos em horas de gravação.
 
-O Serial ClipPRO nasceu para ajudar nesse processo: transformar VODs em clipes com apoio de inteligência artificial, reduzindo o trabalho repetitivo de localizar, analisar e preparar trechos de vídeo.
+O Serial ClipPRO nasceu para ajudar nesse processo: transformar VODs da Twitch, do YouTube e da Kick em cortes verticais com legenda, com apoio de inteligência artificial, reduzindo o trabalho repetitivo de localizar, analisar e preparar trechos de vídeo.
+
+É **gratuito e de código aberto** (licença MIT) e roda no próprio PC: a IA é local, sem assinatura, sem conta e sem limite de minutos. Os vídeos não saem da máquina de quem usa.
 
 É um dos projetos em que mais exploro Python, modelos de linguagem, processamento de conteúdo e a integração de diferentes etapas em um fluxo de trabalho prático.
 
+[![Repositório no GitHub](https://img.shields.io/github/stars/denishark333/SerialClipPRO-Local-AI?style=for-the-badge&logo=github&label=Estrelas&color=8b5cf6)](https://github.com/denishark333/SerialClipPRO-Local-AI) [![Download](https://img.shields.io/github/v/release/denishark333/SerialClipPRO-Local-AI?style=for-the-badge&label=Download&color=84cc16)](https://github.com/denishark333/SerialClipPRO-Local-AI/releases/latest)
+
 ### [Serial Creator Studio](https://creatorstudio.serialhealer.com.br/)
+
+<a href="https://creatorstudio.serialhealer.com.br/"><img src="./profile/banners/02_serial_creator_studio.webp" alt="Serial Creator Studio: YouTube, Twitch e Kick numa dashboard só" width="100%" /></a>
 
 O Serial Creator Studio nasceu de outra dificuldade que conheço bem como streamer: acompanhar canais e conteúdos espalhados por várias plataformas.
 
@@ -79,6 +71,23 @@ Estou desenvolvendo uma Dashboard para centralizar a administração de **YouTub
 
 Cada usuário pode entrar com sua conta e conectar outros canais ao próprio estúdio. A integração Google já foi verificada, e o projeto continua evoluindo com o uso real.
 
+### [Chrono Odyssey | Interactive Map](https://www.chronoodyssey.com.br)
+
+<a href="https://www.chronoodyssey.com.br"><img src="./profile/banners/03_chrono_odyssey_mapa.webp" alt="Chrono Odyssey: mapa interativo com pontos de interesse e filtros para explorar Setera" width="100%" /></a>
+
+Começou com uma necessidade simples: facilitar a exploração e a troca de informações sobre o mundo de *Chrono Odyssey*.
+
+O projeto cresceu para um mapa interativo com pontos de interesse, filtros e recursos de colaboração. Foi desenvolvido pensando na participação da comunidade, não apenas na consulta de informações.
+
+Um dos resultados mais interessantes tem sido a visibilidade do projeto nas buscas pelo jogo, mesmo concorrendo por atenção com fontes oficiais. Para mim, é um bom exemplo de como uma ferramenta independente pode conquistar espaço quando resolve um problema real.
+
+### [Serial Healer's HUB](https://www.serialhealer.com.br)
+
+<a href="https://www.serialhealer.com.br"><img src="./profile/banners/04_serial_healer_hub.webp" alt="Serial Healer's HUB: minhas lives, a comunidade e os projetos num só lugar" width="100%" /></a>
+
+O Serial Healer é o ponto de encontro entre minhas livestreams, os projetos que desenvolvo e as comunidades das quais participo.
+
+Mais do que reunir links, a ideia é ter um espaço próprio para publicar conteúdo, disponibilizar ferramentas e dar continuidade ao que acontece durante as transmissões. É também onde posso experimentar soluções que fazem sentido tanto para mim quanto para outros jogadores e criadores.
 
 ## Uma ideia maior: ferramentas que conversam entre si
 
