@@ -28,7 +28,7 @@ jobs:
       - name: Generate streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
-          options: user=${{ github.repository_owner }}&theme=rust-ferris-dark&hide_border=true&border_radius=4.5&timezone=America%2FSao_Paulo&disable_animations=true
+          options: user=${{ github.repository_owner }}&hide_border=false&border=58a6ff&border_radius=12&background=0d1117&stroke=30363d&ring=22d3ee&fire=a371f7&currStreakNum=e6edf3&currStreakLabel=22d3ee&sideNums=58a6ff&sideLabels=e6edf3&dates=8b949e&card_width=645&card_height=195&timezone=America%2FSao_Paulo&disable_animations=true
           path: profile/streak.svg
 
       - name: Commit updated card
