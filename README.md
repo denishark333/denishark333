@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou SerialHealer_</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Ilustração em pixel art de uma pessoa programando de noite" width="100%" />
+<img src="./profile/serialhealer.gif" alt="Pixel art animada do SerialHealer dormindo na mesa do computador, com o perfil da Steam aberto na tela" width="100%" />
 
 ## Sobre mim
 
